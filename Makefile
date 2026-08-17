@@ -2,7 +2,13 @@
 #   Resume makefile using LaTex
 ####################################################################################################
 
-TEXPATH=C:\Program Files\MiKTeX 2.9\miktex\bin
+UNAME:=$(shell uname)
+ifneq ($(UNAME), Linux)
+    PLATFORM=WIN
+    TEXPATH=C:\Program Files\MiKTeX 2.9\miktex\bin
+else
+    PLATFORM=LNX
+endif
 SOURCE=resume
 TEMPLATE=resume.cls
 
@@ -10,9 +16,9 @@ TEMPLATE=resume.cls
 
 #all: $(SOURCE).pdf
 $(SOURCE).pdf: $(SOURCE).tex
-	$(TEXPATH)\latex.exe $(SOURCE).tex
-	$(TEXPATH)\dvips.exe -P pdf $(SOURCE).dvi
-	$(TEXPATH)\ps2pdf.exe $(SOURCE).ps
+	$(TEXPATH)\latex $(SOURCE).tex
+	$(TEXPATH)\dvips -P pdf $(SOURCE).dvi
+	$(TEXPATH)\ps2pdf $(SOURCE).ps
 #	$(TEXPATH)\pdflatex.exe $(SOURCE).tex
 
 clean:

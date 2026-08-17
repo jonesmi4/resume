@@ -67,8 +67,10 @@
 % \printname is used to print the name as a page header
 \def \printname {
   \begingroup
-    \hfil{\MakeUppercase{\namesize\bf \@name}}\hfil
-    \nameskip\break
+%    \hfil{\MakeUppercase{\namesize\bf \@name}}\hfil
+    \hfil{\@name}\hfil
+%    \nameskip\break
+    \smallskip
   \endgroup
 }
 
