@@ -5,8 +5,7 @@
 UNAME:=$(shell uname)
 ifneq ($(UNAME), Linux)
     PLATFORM=WIN
-    #TEXPATH="C:\Program Files\MiKTeX 2.9\miktex\bin\x64"
-    TEXPATH=C:/Program\ Files/MiKTeX\ 2.9/miktex/bin/x64
+    TEXPATH=C:\Program Files\MiKTeX 2.9\miktex\bin
 else
     PLATFORM=LNX
 endif
@@ -17,9 +16,9 @@ TEMPLATE=resume.cls
 
 #all: $(SOURCE).pdf
 $(SOURCE).pdf: $(SOURCE).tex
-	$(TEXPATH)/latex $(SOURCE).tex
-	$(TEXPATH)/dvips -P pdf $(SOURCE).dvi
-	$(TEXPATH)/ps2pdf $(SOURCE).ps
+	$(TEXPATH)\latex $(SOURCE).tex
+	$(TEXPATH)\dvips -P pdf $(SOURCE).dvi
+	$(TEXPATH)\ps2pdf $(SOURCE).ps
 #	$(TEXPATH)\pdflatex.exe $(SOURCE).tex
 
 clean:
