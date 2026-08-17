@@ -1,19 +1,5 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% Medium Length Professional CV
-% LaTeX Template
-% Version 2.0 (8/5/13)
-%
-% This template has been downloaded from:
-% http://www.LaTeXTemplates.com
-%
-% Original author:
-% Trey Hunner (http://www.treyhunner.com/)
-%
-% Important note:
-% This template requires the resume.cls file to be in the same directory as the
-% .tex file. The resume.cls file provides the resume style used for structuring the
-% document.
-%
+% Matthew I. Jones - Resume
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %----------------------------------------------------------------------------------------
@@ -22,71 +8,68 @@
 
 \documentclass{resume} % Use the custom resume.cls style
 
-\usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry} % Document margins
+%\usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry} % Document margins
+\usepackage[left=0.65in,top=0.55in,right=0.65in,bottom=0.55in]{geometry}
 
-\name{Matthew I. Jones} % Your name
-\address{1685 Morningside Ave \\ Pittsburgh, PA 15206} % Your address
-\address{(724)~$\cdot$~255~$\cdot$~1042 \\ mattijones84@gmail.com} % Your phone number and email
+\name{Matthew I. Jones}
+\address{1685 Morningside Ave \\ Pittsburgh, PA 15206}
+\address{(724)~$\cdot$~255~$\cdot$~1042 \\ mattijones84@gmail.com}
 
 \begin{document}
 
+%----------------------------------------------------------------------------------------
+% PROFESSIONAL SUMMARY
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Professional Summary}
+
+Embedded Software Engineer with extensive experience developing software for robotics, autonomous vehicles, industrial automation, and safety-critical transportation systems. Experienced in C/C++, embedded Linux, FreeRTOS, CANopen, motor control, device drivers, networking, and industrial PLC systems. Strong background integrating embedded software with hardware, sensors, actuators, and higher-level application systems.
+
+\end{rSection}
 
 %----------------------------------------------------------------------------------------
-%	Objective Section
-%----------------------------------------------------------------------------------------
-
-
-%{\bf B.S in Engineering Physics} \hfill {\em May 2006} \\ 
-%St. Bonaventure University, St Bonaventure, NY \\
-
-%\begin{rSection}{Objective}
-%Embedded Software Engineer with experience in embedded  firmware and controls.
-%\end{rSection}
-
-
-%----------------------------------------------------------------------------------------
-%	Work Experience Section
+% EXPERIENCE
 %----------------------------------------------------------------------------------------
 
 \begin{rSection}{Experience}
-%------------------------------------------------
 
-\begin{rSubsection}{Berkshire Grey}{Oct 2023 - Present}{Principal Software Engineer - Robotics}{Pittsburgh, PA}
-\item Develop and maintain Siemens PLC software for robotic and automation systems using Structured Control Language and Ladder Logic in TIA Portal.
-\item Implement communication between PLCs and higher-level application layers using Profinet and MQTT communication protocols.
-\item Designed and integrated CANopen-based linear actuator control.
-\item Developed controls for stepper motor control.
-\item Enhance diagnostic capabilities through robust fault reporting and mechanisms.
-\item Develop HMI interfaces for system monitoring, control, and fault reporting.
-\item Collaborate with cross-functional teams to ensure seamless integration between PLCs, and robotic subsystems.
+\begin{rSubsection}{Berkshire Grey}{\em Oct 2023 - Present}{Principal Software Engineer - Robotics}{Pittsburgh, PA}
+\item Develop and maintain Siemens PLC software for robotic and industrial automation systems using Structured Control Language (SCL) and Ladder Logic in TIA Portal.
+\item Implement communication between PLCs and higher-level application software using Profinet and MQTT OPC UA.
+\item Designed and integrated CANopen-based linear actuator control for robotic automation systems.
+\item Developed stepper-motor control software for automated systems.
+\item Enhanced system diagnostics through fault detection, reporting, and recovery mechanisms.
+\item Developed HMI interfaces for system monitoring, machine control, and fault reporting.
+\item Collaborate with software, controls, and robotics engineers to integrate PLC software with robotic subsystems.
 \end{rSubsection}
 
 \begin{rSubsection}{Berkshire Grey}{\em Apr 2019 - Oct 2023}{Senior Software Engineer - Mobile}{Pittsburgh, PA}
-\item Developed application firmware for AGV in Linux and FreeRtos
-\item Developed CANopen application driver for master node, CiA 301 \& CiA 402
-\item Tuned motor controllers in velocity and position mode for AGV
-\item Developed application drivers for various sensors (IMU, barcode scanner, BMS)
-\item Device tree configuration and IIO kernel driver for encoder
-\item Worked with vendors to debug and find solutions to issues
-\item Created software to support various testing needs (EMI/ESD, Battery, Demos)
+\item Developed embedded application firmware for autonomous guided vehicles using Linux and FreeRTOS.
+\item Developed a CANopen master application driver supporting CiA 301 and CiA 402.
+\item Tuned motor controllers for velocity and position control modes on autonomous mobile robots.
+\item Developed embedded application drivers for sensors and peripherals including IMUs, barcode scanners, and battery-management systems.
+\item Configured Linux device trees and developed an IIO kernel driver for encoder hardware.
+\item Collaborated with component vendors to diagnose and resolve embedded-system issues.
+\item Developed software and test utilities supporting EMI/ESD testing, battery testing, system validation, and demonstrations.
 \end{rSubsection}
 
-%------------------------------------------------
-\begin{rSubsection}{Ansaldo-STS}{\em May 2014 - Mar 2019}{Senior Software Engineer - CAB}{Pittsburgh, PA}
-\item Developed automatic train operation software for automatic train control.
+\begin{rSubsection}{Ansaldo-STS (now Hitachi Rail)}{\em May 2014 - Mar 2019}{Senior Software Engineer - CAB}{Pittsburgh, PA}
+\item Developed automatic train operation software for automatic train control systems.
 \item Performed static and dynamic field testing for vehicle integration and system validation.
-\item Field tested and tuned marker detection unit software.
-\item Developed RC filter for transmission line on vehicle.
-\item Recorded audio frequency signaling for playback in lab, to facilitate SW development.
-\item Developed scripts to process field recordings for quicker analysis of perceived faults.
+\item Field-tested and tuned marker-detection software for railway vehicle systems.
+\item Developed an RC filter for transmission-line signal conditioning on rail vehicles.
+\item Developed tools to record and replay audio-frequency signaling in the laboratory to support software development and debugging.
+\item Created scripts to process field recordings and accelerate analysis of system faults.
 \end{rSubsection}
-%------------------------------------------------
-\begin{rSubsection}{Ansaldo-STS}{\em May 2011 - May 2014} {Software Engineer - PDE}{Pittsburgh, PA}
-\item Developed vital software on a 2oo2 architecture, comprised of a NiosII and Microblaze CPU.
-\item Worked internationally to port a proprietary peer to peer protocol on an existing platform.
-\item Developed application software for uClinux.
-\item Analyzed, debugged, and fixed issues with existing in-service products.
-\item Developed Wireshark LUA dissectors for network debugging of proprietary protocols.
+
+\newpage
+
+\begin{rSubsection}{Ansaldo-STS (now Hitachi Rail)}{\em May 2011 - May 2014} {Software Engineer - PDE}{Pittsburgh, PA}
+\item Developed vital embedded software for a 2oo2 architecture based on Nios II and MicroBlaze processors.
+\item Ported a proprietary peer-to-peer communications protocol to an existing embedded platform.
+\item Developed application software for uClinux-based embedded systems.
+\item Analyzed, debugged, and resolved issues in deployed railway control products.
+\item Developed Wireshark Lua dissectors for debugging proprietary network protocols.
 \end{rSubsection}
 %------------------------------------------------
 %\begin{rSubsection}{GE Transportation}{\em December 2006 - August 2007}{Intern}{Erie, PA}
@@ -103,72 +86,63 @@
 
 \end{rSection}
 
-\newpage
+
 
 %----------------------------------------------------------------------------------------
-%	Technical Strengths Section
+% PERSONAL PROJECTS
 %----------------------------------------------------------------------------------------
 
-\begin{rSection}{Software \& Hardware Strengths}
-\begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
+%\begin{rSection}{Personal Projects \& Technical Interests}
 
-Languages & C/C++, VHDL, ASM (PIC, NiosII, Microblaze, 8051) \\
-Scripting & Bash, Makefiles, Lua, Python \\
-Tools & Git, SVN, Fossil, Labview, Matlab, Docker, Kicad \\
-Communications & Serial, CAN, Ethernet, I2C, SPI \\
-Systems & Linux, FreeRtos, uClinux, uCosII \\
-Debugging & Oscilloscope, Multimeter, Spectrum Analyzer, Waveform Generator, etc \\
-Other & Soldering, Crimping (making cables for development/testing)
-
-\end{tabular}
-\end{rSection}
-
-%----------------------------------------------------------------------------------------
-%	Personal Projects Section
-%----------------------------------------------------------------------------------------
-
-%\begin{rSection}{Miscellaneous Skills}
-
-%\begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
-%Microcontrollers & 8,16-bit PIC, MSP430, AVR, ARM \\
-%PLD & Xilinx CPLD \& FPGA, Altera CPLD \& FPGA \\
-%Sensors & Temperature, Humidity, Pressure \\
-%Devices & Flash, ADC, DAC, Motors, LCD, Ethernet \\
-%Other & Breadboarding, KiCad, RTL-SDR, Soldering
-%\end{tabular}
-
-
-%Section content\ldots
-%\begin{rSubsection}{Microcontrollers}{}{}{}
-%\begin{rSubsection}{}{}{}{}
-%\item 8 \& 16 bit PIC, AVR, MSP430, Coldfire.
-%\item Interface with various sensors, and devices.
+%\begin{rSubsection}{Robotics \& Machine Vision}{}{}{}
+%\item Developed personal robotics projects using ABB IRB1200 robots and RobotStudio, including robot configuration, pose acquisition, and integration with external software.
+%\item Developed C++ computer-vision applications using OpenCV for fiducial-marker detection and pose estimation with ArUco and AprilTag markers.
+%\item Integrated a FLIR Blackfly camera using the Spinnaker SDK for image acquisition and machine-vision experimentation.
+%\item Explored camera calibration, coordinate-frame transformations, and hand-eye calibration for robot-to-camera integration.
+%\item Developed software to interface with ABB IRC5 controllers using Robot Web Services (RWS).
 %\end{rSubsection}
 
-%\begin{rSubsection}{Prototyping}{}{}{}
-%\item Breadboarding, Soldering
-%\item Layout in EagleCAD
+%\begin{rSubsection}{CAD, Fabrication \& Prototyping}{}{}{}
+%\item Design mechanical components and assemblies using SolidWorks and Fusion 360.
+%\item Design and fabricate custom parts using 3D printing for robotics and electronics projects.
+%\item Integrate custom mechanical components with sensors, cameras, motors, and robotic systems.
 %\end{rSubsection}
 
 %\end{rSection}
 
 %----------------------------------------------------------------------------------------
-%	Education Section
+% TECHNICAL SKILLS
 %----------------------------------------------------------------------------------------
 
-\begin{rSection}{Education}
+\begin{rSection}{Technical Skills}
 
-{\bf M.S. in Embedded Software Engineering} \hfill {\em August 2009} \\ 
-Gannon University, Erie, PA \\
-%Member of Eta Kappa Nu \\
-%Overall GPA: 3.8
-
-{\bf B.S in Engineering Physics} \hfill {\em May 2006} \\ 
-St. Bonaventure University, St Bonaventure, NY \\
-Minor in Mathematics
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{3ex}} p{0.73\textwidth} }
+Languages & C, C++, VHDL, Assembly (PIC, STM32, Nios II, MicroBlaze, 8051) \\
+Embedded Systems & Embedded Linux, FreeRTOS, uClinux, uC/OS-II, firmware development, device drivers, device-tree configuration \\
+Controls \& Robotics & CANopen, CiA 301, CiA 402, motor control, actuator control, Siemens PLC, Structured Control Language (SCL), Ladder Logic, TIA Portal \\
+Communications & CAN, Ethernet, Profinet, MQTT, Serial, I2C, SPI \\
+Robotics \& Vision & ABB RobotStudio, OpenCV, FLIR Spinnaker \\
+CAD \& Fabrication & SolidWorks, Fusion 360, 3D printing \\
+Software \& Tools & Git, SVN, Fossil, Bash, Python, Lua, Make, Docker, MATLAB, LabVIEW, KiCad \\
+Debugging \& Hardware & Oscilloscope, multimeter, spectrum analyzer, waveform generator, soldering, cable fabrication \\
+\end{tabular}
 
 \end{rSection}
 
 %----------------------------------------------------------------------------------------
+% EDUCATION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Education}
+
+{\bf M.S. in Embedded Software Engineering} \hfill {\em August 2009} \\
+Gannon University, Erie, PA \\
+%Member of Eta Kappa Nu \\
+%Overall GPA: 3.8
+
+{\bf B.S. in Engineering Physics, Minor in Mathematics} \hfill {\em May 2006} \\
+St. Bonaventure University, St. Bonaventure, NY
+
+\end{rSection}
 
 \end{document}
